@@ -15,6 +15,9 @@ const INDEXABLE_PATHS = new Set<string>([
 ]);
 const INDEXABLE_FILES = new Set<string>([
   "/favicon.png",
+  "/favicon.ico",
+  "/apple-touch-icon.png",
+  "/kennion-logo.png",
   "/robots.txt",
   "/sitemap.xml",
   "/llms.txt",
