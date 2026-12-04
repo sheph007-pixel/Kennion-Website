@@ -18,6 +18,7 @@ const INDEXABLE_FILES = new Set<string>([
   "/favicon.ico",
   "/apple-touch-icon.png",
   "/kennion-logo.png",
+  "/og-image.jpg",
   "/robots.txt",
   "/sitemap.xml",
   "/llms.txt",
